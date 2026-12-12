@@ -44,7 +44,11 @@
 2. 填接口地址、API key、模型名，保存。
 3. 回到写作页，在正文里按 Tab 试试续写。
 
-支持三种接口：OpenAI 兼容、Anthropic、Gemini。
+支持三种接口：
+
+- **OpenAI 兼容**：不只是 GPT。DeepSeek、通义千问、智谱、Kimi、豆包、硅基流动、OpenRouter、Ollama 等都用这一种。大多数模型服务属于这一类。
+- **Anthropic**：Claude 的官方接口。
+- **Gemini**：Google 的官方接口。
 
 不用 AI 功能时，软件不联网也能正常写。
 
